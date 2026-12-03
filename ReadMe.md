@@ -6,6 +6,8 @@ Open a Scratchpad tab, start typing, and pick up where you left off. Use named N
 
 ![Frogpad on Windows with three Scratchpad tabs and a sample project checklist](frogpad-screenshot.png)
 
+**[Download the Frogpad alpha](https://github.com/Worried504/FrogPad/releases)** · Windows and macOS
+
 ## Try Frogpad v0.5.0
 
 This is an early test release for **Windows and macOS**. Open **v0.5.0** on this project’s **Releases** page and download the file for your platform.
