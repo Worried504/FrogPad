@@ -19,7 +19,7 @@ Choose a release on the downloads page and look under **Assets** for your platfo
 
 1. Download the Mac disk image. The `macos-arm64-Frogpad.dmg` file is for Apple Silicon Macs.
 2. Open the disk image and drag **Frogpad.app** into **Applications**.
-3. Open Frogpad from **Applications**. See the [Mac installation guide](appleOS.md) if macOS asks you to approve the first launch.
+3. Open Frogpad from **Applications**. See the [Mac Troubleshooting guide](appleOS.md) if macOS asks you to approve the first launch.
 
 ## What you can do
 
