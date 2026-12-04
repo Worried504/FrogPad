@@ -1,5 +1,10 @@
 ## FrogPad Troubleshooter
 
+### Apples Security
+Part of Apples security is the signing of applications to provide a level of comfort to users using the application and people who would attempt to do harm to the system.  Sadly, this is an expected result of me not signing my applications with xcode / the paid for Apple Dev license.
+
+**I will not fault you or disparage you for opting not to use my app in an unsigned state.**
+
 *Description:*
 I have not paid for the Apple Developers license.  In order to fix this issue I have to pay Apple 100.00 dollars (US) for a license so I can sign it with xcode.  Below is how you can current get around the issue (not ideal).
 
@@ -25,9 +30,6 @@ I have not paid for the Apple Developers license.  In order to fix this issue I 
 - You will be prompted to enter your password
 
 After you successfully validate yourself the application will open.  You will only need to do this once per installation.  This sucks and I'm looking to see if there is any other way to get around Apple's signature requirements.
-
-### Why does this happen?
-This happens because Apple likes to have applications signed in order for you to use them.  If this bothers you. I completely understand.  This is a github application by an unknown asking for a lot.
 
 Thank you for stopping by and looking at my application.
 
