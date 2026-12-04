@@ -1,7 +1,7 @@
 ## FrogPad Troubleshooter
 
 *Description:*
-I have not paid for the Apple Developers license.  Due to this the application does not open natively on the MacOS system.  To fix this you need to perform the following actions.
+I have not paid for the Apple Developers license.  In order to fix this issue I have to pay Apple 100.00 dollars (US) for a license so I can sign it with xcode.  Below is how you can current get around the issue (not ideal).
 
 ### Directions:
 - Download the app from [Releases](https://github.com/Worried504/FrogPad/releases)
@@ -14,11 +14,17 @@ I have not paid for the Apple Developers license.  Due to this the application d
 ![Alt text](/images/appleError.png)
 - Click `done`
 - System Settings -> Privacy & Security
-![Alt text](/images/openAnyways.png)
-- Scroll all the way to the bottom and look for `Security`
-- `Open anyways`
+- Scroll way down till you find `Security`
 
-You should see a button under security that says `Open Anyways`.  Use this button to permit the application.  This will bring up a password prompt to enter your password to permit this action and allow this through.
+![Alt text](/images/openAnways.png)
+- Click `Open anyway`
+- A second windows will pop up
+- Click `open anyway`
+
+![Alt text](/images/open.png)
+- You will be prompted to enter your password
+
+After you successfully validate yourself the application will open.  You will only need to do this once per installation.  This sucks and I'm looking to see if there is any other way to get around Apple's signature requirements.
 
 ### Why does this happen?
 This happens because Apple likes to have applications signed in order for you to use them.  If this bothers you. I completely understand.  This is a github application by an unknown asking for a lot.
