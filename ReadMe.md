@@ -1,3 +1,5 @@
+[Apple Installer](appleOS.md)
+
 # 🐸 Frogpad
 
 **A local-first desktop notebook for quick thoughts, checklists, and notes worth keeping.**
