@@ -8,6 +8,8 @@ Open a Scratchpad tab to jot something down in the moment, or create a named Not
 
 👉 **[Download Frogpad for Windows or macOS](https://github.com/Worried504/FrogPad/releases)**
 
+*Curious why I built Frogpad or what's under the hood? Read the **[Frogpad FAQ](faq.md)**.*
+
 ---
 
 ## 🚀 Getting Started
