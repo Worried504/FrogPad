@@ -4,6 +4,8 @@
 
 Open a Scratchpad tab to jot something down in the moment, or create a named Note when you want to organize and find it later. Frogpad saves automatically as you type and works completely offline—no account, cloud sync, or setup required.
 
+![Alt text](/images/frogpad-screenshot.png)
+
 👉 **[Download Frogpad for Windows or macOS](https://github.com/Worried504/FrogPad/releases)**
 
 ---
