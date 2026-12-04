@@ -1,58 +1,52 @@
-[Apple Installer](appleOS.md)
-
-# 🐸 Frogpad
+# Frogpad
 
 **A local-first desktop notebook for quick thoughts, checklists, and notes worth keeping.**
 
-Open a Scratchpad tab, start typing, and pick up where you left off. Use named Notes when you want to keep something organized. Frogpad saves as you go and works offline without an account.
+Open a Scratchpad tab to jot something down, or create a named Note when you want to find it again later. Frogpad saves as you type and works offline without an account.
 
-![Frogpad on Windows with three Scratchpad tabs and a sample project checklist](frogpad-screenshot.png)
+[Download Frogpad for Windows or macOS](https://github.com/Worried504/FrogPad/releases)
 
-**[Download the Frogpad alpha](https://github.com/Worried504/FrogPad/releases)** · Windows and macOS
+## Install Frogpad
 
-## Try Frogpad v0.5.0
-
-This is an early test release for **Windows and macOS**. Open **v0.5.0** on this project’s **Releases** page and download the file for your platform.
+Choose a release on the downloads page and look under **Assets** for your platform.
 
 ### Windows
 
-1. Download and run **`Frogpad-Setup.exe`**.
-2. Open **Frogpad** from the Windows Start menu.
+1. Download and run `Frogpad-Setup.exe`.
+2. Open **Frogpad** from the Start menu.
 
 ### macOS
 
-1. Download the macOS build. If multiple Mac downloads are listed, choose the one for your Mac’s processor.
-2. Open the download and move **Frogpad.app** to **Applications**, then launch it.
-
-Click **+** beside Scratchpad to open another tab, or **New note** to create a named note.
-
-Click **?** at the bottom of the sidebar for the quick reference.
+1. Download the Mac disk image. The `macos-arm64-Frogpad.dmg` file is for Apple Silicon Macs.
+2. Open the disk image and drag **Frogpad.app** into **Applications**.
+3. Open Frogpad from **Applications**. See the [Mac installation guide](appleOS.md) if macOS asks you to approve the first launch.
 
 ## What you can do
 
-| Feature | Try it |
+| Feature | How it works |
 | --- | --- |
-| **Scratchpad tabs** | Keep a few ideas open side by side. Each tab saves automatically. |
-| **Rich-text editing** | Add headings, nested lists, checkboxes, links, code blocks, and dividers in Scratchpad or Notes. |
-| **Paste, import, and export** | Paste Markdown or supported rich-text formatting. Import and export Markdown, HTML, and plain text. |
-| **Full-text search** | Search titles and note text across your Scratchpads and Notes. |
-| **History and Trash** | Preview and restore an earlier saved version, or recover an item from Trash. |
+| **Scratchpad tabs** | Click **+** beside Scratchpad to keep separate tabs for quick ideas, drafts, and checklists. Each tab saves automatically. |
+| **Formatted notes** | Click **New note** to create a named document. Both editors support headings, nested lists, checkboxes, links, and dividers. |
+| **Code blocks** | Tag a block with a language for syntax highlighting. Hover over the block to show the language picker and copy icon. |
+| **Import and export** | Paste Markdown or supported rich text. Import and export Markdown, HTML, and plain text. |
+| **Search, History, and Trash** | Search notes and Scratchpads by title or text. Restore an earlier version, recover a deleted item, or empty Trash. |
+| **Appearance** | Use the sun or moon icon in Settings to switch between light and dark mode. |
 
-## Help test Frogpad
+Click **?** at the bottom of the sidebar for the quick reference. To check for a newer release, open **Settings → Updates**.
 
-Try using Frogpad for something you’d normally put in a scratchpad. Paste from another app, check off a few tasks, or close and reopen Frogpad to see how it fits your workflow.
+## Send feedback
 
-If something feels off, **open an issue on GitLab or send me a message**. For a bug, include your Frogpad version, your operating system and version, what you did, and what happened. A screenshot or small sample is helpful if you can share it without exposing private notes.
+Send me a message with your feedback. For a bug, include your Frogpad version, your operating system and version, what you did, and what happened. A screenshot or short example helps if you can share it without exposing private notes.
 
-Feature requests are welcome too. Tell me what you were trying to do when you reached for a different app.
+For a feature request, tell me what you were trying to do and where you got stuck.
 
-## Where your notes live
+## Where Frogpad saves your data
 
-Frogpad stores your Scratchpads, Notes, Trash, and version history in a local SQLite database named **`frogpad.sqlite`**.
+Frogpad stores Scratchpads, Notes, Trash, and version history in a local SQLite database named `frogpad.sqlite`.
 
 | Platform | Notebook folder |
 | --- | --- |
 | Windows | `%LOCALAPPDATA%\app.frogpad.notebook\stable` |
 | macOS | `~/Library/Application Support/app.frogpad.notebook/stable` |
 
-On Windows, paste the folder path into File Explorer’s address bar. On macOS, press **Command+Shift+G** in Finder and paste the Mac path.
+On Windows, paste the folder path into File Explorer’s address bar. On macOS, press **Command+Shift+G** in Finder and paste the path. [Electrobun’s app data layout](https://docs.electrobun.dev/electrobun/apis/paths/)
