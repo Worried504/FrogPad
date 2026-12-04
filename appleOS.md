@@ -4,7 +4,7 @@
 I have not paid for the Apple Developers license.  Due to this the application does not open natively on the MacOS system.  To fix this you need to perform the following actions.
 
 ### Directions:
-- Download the app from releases
+- Download the app from [Releases](https://github.com/Worried504/FrogPad/releases)
 - Double click to install.
 - Slide app into the applications folder.
 - Go to apps and launch the app.
