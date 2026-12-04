@@ -14,7 +14,7 @@ I have not paid for the Apple Developers license.  Due to this the application d
 ![Alt text](/images/appleError.png)
 - Click `done`
 - System Settings -> Privacy & Security
-
+![Alt text](/images/openAnyways.png)
 - Scroll all the way to the bottom and look for `Security`
 - `Open anyways`
 
