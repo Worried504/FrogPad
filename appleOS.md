@@ -10,7 +10,11 @@ I have not paid for the Apple Developers license.  Due to this the application d
 - Go to apps and launch the app.
 
 **Note:  At this point you will get an error about the application being damage.  To fix this perform the following actions.
+
+![Alt text](/images/appleError.png)
+- Click `done`
 - System Settings -> Privacy & Security
+
 - Scroll all the way to the bottom and look for `Security`
 - `Open anyways`
 
