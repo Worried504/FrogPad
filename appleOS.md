@@ -14,7 +14,7 @@ I have not paid for the Apple Developers license.  In order to fix this issue I 
 - Slide app into the applications folder.
 - Go to apps and launch the app.
 
-**Note:  At this point you will get an error about the application being damage.  To fix this perform the following actions.
+**Note:  At this point you will get a warning about not being able to verify the application.  To fix this perform the following actions.
 
 ![Alt text](/images/appleError.png)
 - Click `done`
