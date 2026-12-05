@@ -25,6 +25,8 @@ Visit the [Releases page](https://github.com/Worried504/FrogPad/releases), selec
 2. Open the downloaded file and drag **Frogpad.app** into your **Applications** folder.
 3. Open Frogpad from **Applications**. *(If macOS asks for permission to open the app for the first time, check out the [Mac Troubleshooting Guide](appleOS.md).)*
 
+Understanding Apples Gatekeeper ([Read me](https://support.apple.com/en-us/102445)
+
 ---
 
 ## ✨ Features
