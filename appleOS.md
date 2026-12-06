@@ -16,13 +16,14 @@ I have not paid for the Apple Developers license.  In order to fix this issue I 
 
 **Note:  At this point you will get a warning about not being able to verify the application.  To fix this perform the following actions.
 
-<img src="/images/appleError.png" style="display: block; width: 400px; height: 400px; margin-left: auto; margin-right: auto;">
+![Alt text](/images/appleError.png)
 - Click `done`
 - System Settings -> Privacy & Security
 - Scroll way down till you find `Security`
 
 
 ![Alt text](/images/openAnways.png)
+
 - Click `Open anyway`
 - A second windows will pop up
 - Click `open anyway`
