@@ -16,7 +16,7 @@ I have not paid for the Apple Developers license.  In order to fix this issue I 
 
 **Note:  At this point you will get a warning about not being able to verify the application.  To fix this perform the following actions.
 
-![Alt text](/images/appleError.png)
+<img src="/images/appleError.png" style="display: block; width: 400px; height: 400px; margin-left: auto; margin-right: auto;">
 - Click `done`
 - System Settings -> Privacy & Security
 - Scroll way down till you find `Security`
