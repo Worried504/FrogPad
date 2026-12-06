@@ -21,6 +21,7 @@ I have not paid for the Apple Developers license.  In order to fix this issue I 
 - System Settings -> Privacy & Security
 - Scroll way down till you find `Security`
 
+
 ![Alt text](/images/openAnways.png)
 - Click `Open anyway`
 - A second windows will pop up
