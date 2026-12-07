@@ -2,6 +2,10 @@
 
 **A fast, local-first desktop notebook for quick thoughts, checklists, and notes worth keeping.**
 
+![Windows downloads](https://img.shields.io/github/downloads/Worried504/FrogPad/Frogpad-Setup.exe?label=Windows%20downloads&displayAssetName=false)
+
+![Mac downloads](https://img.shields.io/github/downloads/Worried504/FrogPad/macos-arm64-Frogpad.dmg?label=Mac%20downloads&displayAssetName=false)
+
 Open a Scratchpad tab to jot something down in the moment, or create a named Note when you want to organize and find it later. Frogpad saves automatically as you type and works completely offline—no account, cloud sync, or setup required.
 
 ![Alt text](/images/frogpad-screenshot.png)
